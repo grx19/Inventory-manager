@@ -1,24 +1,5 @@
 const STORAGE_KEY = "jt_operations_portal_v1";
 
-// Supabase project credentials
-const SUPABASE_URL = "https://ixzdcvmfazkcjbwvzirp.supabase.co";
-const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_nAEZY3ETRl2hZgzoJoj6Jw_5D941QxY";
-
-// Create shared Supabase client
-window.supabaseClient = window.supabase.createClient(
-    SUPABASE_URL,
-    SUPABASE_PUBLISHABLE_KEY,
-    {
-        auth: {
-            persistSession: true,
-            autoRefreshToken: true,
-            detectSessionInUrl: true
-        }
-    }
-);
-
-console.log("Supabase client initialized");
-
 const DEMO_USERS = [
   { username: "employee", password: "employee123", name: "employee", role: "employee" },
   { username: "employer", password: "admin123", name: "employer", role: "employer" }
