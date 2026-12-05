@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#101d2d" />
+  <title>Jacobs & Thompson gury| Operations Portal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="loginView" class="login-shell">
+    <div class="login-visual">
+      <div class="brand brand-light">
+        <div class="brand-mark">J<span>&</span>T</div>
+        <div class="brand-copy"><strong>JACOBS & THOMPSON</strong><small>OPERATIONS PORTAL</small></div>
+      </div>
+      <div class="visual-content">
+        <div class="eyebrow"><span class="eyebrow-line"></span> WORKFLOW, CONNECTED</div>
+        <h1>One place to<br><em>keep work moving.</em></h1>
+        <p>A clearer view of assignments, materials and order progress across your operation.</p>
+      </div>
+      <div class="visual-bottom"><span>JACOBS & THOMPSON</span><span>BUILT FOR THE WORK</span></div>
+      <div class="visual-orbit orbit-one"></div><div class="visual-orbit orbit-two"></div>
+    </div>
+    <main class="login-panel">
+      <div class="login-top"><span class="mobile-brand">J&T <b>PORTAL</b></span><span class="secure-label"><i></i> SECURE WORKSPACE</span></div>
+      <section class="login-card">
+        <div class="login-icon"><span class="brand-mark mini">J<span>&</span>T</span></div>
+        <p class="eyebrow dark-eyebrow">WELCOME BACK</p>
+        <h2>Sign in to your portal</h2>
+        <p class="muted">Enter your company credentials to continue.</p>
+        <form id="loginForm" class="login-form">
+          <label for="username">Username</label>
+          <div class="input-wrap"><span class="field-icon">◉</span><input id="username" name="username" autocomplete="username" placeholder="Enter your username" required /></div>
+          <label for="password">Password</label>
+          <div class="input-wrap"><span class="field-icon">⌑</span><input id="password" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" required /><button type="button" class="reveal" id="togglePassword" aria-label="Show password">SHOW</button></div>
+          <p id="loginError" class="error-message" role="alert"></p>
+          <button class="primary-btn login-submit" type="submit">Sign in <span>→</span></button>
+        </form>
+        <div class="login-note"><span class="lock">▣</span> Access is managed by your company administrator.</div>
+      </section>
+      <footer class="login-footer"><span>© <span id="year"></span> Jacobs & Thompson</span><span>Internal use only</span></footer>
+    </main>
+  </div>
+
+  <div id="appView" class="app-shell hidden">
+    <aside class="sidebar" id="sidebar">
+      <div class="side-brand">
+        <div class="brand-mark">J<span>&</span>T</div>
+        <div class="brand-copy"><strong>JACOBS & THOMPSON</strong><small>OPERATIONS PORTAL</small></div>
+      </div>
+      <div class="workspace-label">WORKSPACE</div>
+      <nav id="sideNav" class="side-nav"></nav>
+      <div class="sidebar-bottom">
+        <div class="help-card"><div class="help-symbol">?</div><div><strong>Need assistance?</strong><span>Contact your administrator.</span></div></div>
+        <div class="side-user"><div class="avatar" id="sideAvatar">JT</div><div class="side-user-copy"><strong id="sideUserName">User</strong><span id="sideUserRole">Employee</span></div><button id="logoutBtn" class="logout-icon" title="Sign out" aria-label="Sign out">↗</button></div>
+      </div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar">
+        <div class="topbar-left"><button id="mobileMenu" class="mobile-menu" aria-label="Toggle menu">☰</button><div><div class="crumb">JACOBS & THOMPSON <span>/</span> <b id="currentCrumb">OVERVIEW</b></div><div class="topbar-title" id="pageTitle">My assignments</div></div></div>
+        <div class="topbar-right"><div class="today-chip"><span class="calendar-dot">▦</span><span id="todayText"></span></div><div class="top-avatar" id="topAvatar">JT</div></div>
+      </header>
+      <div class="content-wrap">
+        <section id="pageContent"></section>
+      </div>
+      <footer class="app-footer"><span>© <span id="footerYear"></span> Jacobs & Thompson</span><span>Operations Portal <b>•</b> Internal workspace</span></footer>
+    </main>
+  </div>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
